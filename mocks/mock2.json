@@ -1,0 +1,27 @@
+{
+  "supr": [
+    {
+      "question": "Q1: ",
+      "options": ["A", "B", "C", "D"],
+      "answer": "A"
+    },
+    {
+      "question": "Q2: ",
+      "options": ["A", "B", "C", "D"],
+      "answer": "B"
+    }
+  ],
+
+  "reap": [
+    {
+      "question": "Q1: ",
+      "options": ["A", "B", "C", "D"],
+      "answer": "C"
+    },
+    {
+      "question": "Q2: ",
+      "options": ["A", "B", "C", "D"],
+      "answer": "D"
+    }
+  ]
+}

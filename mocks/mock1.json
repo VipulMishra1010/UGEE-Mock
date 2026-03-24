@@ -1,0 +1,421 @@
+{
+  "supr": [
+    {
+      "question": "lim x→0 (1-cosx)/x² = ?",
+      "options": ["0","1/2","1","∞"],
+      "answer": "1/2"
+    },
+    {
+      "question": "Derivative of sinx?",
+      "options": ["cosx","-cosx","sinx","-sinx"],
+      "answer": "cosx"
+    },
+    {
+      "question": "Integral of 1/x dx?",
+      "options": ["lnx","1/x","x","e^x"],
+      "answer": "lnx"
+    },
+    {
+      "question": "Roots of x²-9=0?",
+      "options": ["±3","±9","3 only","-3 only"],
+      "answer": "±3"
+    },
+    {
+      "question": "If A is 2x2 identity, A²=?",
+      "options": ["A","0","2A","-A"],
+      "answer": "A"
+    },
+    {
+      "question": "Probability of getting 6 on die?",
+      "options": ["1/6","1/3","1/2","1"],
+      "answer": "1/6"
+    },
+    {
+      "question": "Mean of 2,4,6,8?",
+      "options": ["4","5","6","3"],
+      "answer": "5"
+    },
+    {
+      "question": "Slope of y=3x+2?",
+      "options": ["3","2","1","0"],
+      "answer": "3"
+    },
+    {
+      "question": "sin²x + cos²x = ?",
+      "options": ["1","0","2","x"],
+      "answer": "1"
+    },
+    {
+      "question": "If log10=1, log100=?",
+      "options": ["2","1","0","10"],
+      "answer": "2"
+    },
+
+    {
+      "question": "Work formula?",
+      "options": ["F×d","F/d","d/F","F²"],
+      "answer": "F×d"
+    },
+    {
+      "question": "Unit of power?",
+      "options": ["Watt","Joule","Newton","Volt"],
+      "answer": "Watt"
+    },
+    {
+      "question": "Velocity = ?",
+      "options": ["displacement/time","distance/time²","force/mass","none"],
+      "answer": "displacement/time"
+    },
+    {
+      "question": "Acceleration due to gravity near earth?",
+      "options": ["9.8","10","8","7"],
+      "answer": "9.8"
+    },
+    {
+      "question": "Ohm's law?",
+      "options": ["V=IR","I=VR","R=VI","none"],
+      "answer": "V=IR"
+    },
+    {
+      "question": "Energy conserved in?",
+      "options": ["closed system","open system","none","both"],
+      "answer": "closed system"
+    },
+    {
+      "question": "Heat flows from?",
+      "options": ["hot to cold","cold to hot","both","none"],
+      "answer": "hot to cold"
+    },
+    {
+      "question": "Frequency unit?",
+      "options": ["Hz","m","s","kg"],
+      "answer": "Hz"
+    },
+    {
+      "question": "Momentum formula?",
+      "options": ["mv","m/v","v/m","m²v"],
+      "answer": "mv"
+    },
+    {
+      "question": "Light speed approx?",
+      "options": ["3×10⁸","3×10⁶","3×10⁵","3×10⁷"],
+      "answer": "3×10⁸"
+    },
+
+    {
+      "question": "Atomic number defines?",
+      "options": ["protons","neutrons","electrons","mass"],
+      "answer": "protons"
+    },
+    {
+      "question": "pH<7 means?",
+      "options": ["acidic","basic","neutral","none"],
+      "answer": "acidic"
+    },
+    {
+      "question": "Mole equals?",
+      "options": ["6.022e23","1e23","6e22","1e22"],
+      "answer": "6.022e23"
+    },
+    {
+      "question": "Periodic trend of atomic size?",
+      "options": ["increase down","decrease down","constant","random"],
+      "answer": "increase down"
+    },
+    {
+      "question": "Bond in NaCl?",
+      "options": ["ionic","covalent","metallic","hydrogen"],
+      "answer": "ionic"
+    },
+    {
+      "question": "Catalyst does?",
+      "options": ["increase rate","decrease rate","stop reaction","none"],
+      "answer": "increase rate"
+    },
+    {
+      "question": "Equilibrium means?",
+      "options": ["forward=backward rate","reaction stops","products only","none"],
+      "answer": "forward=backward rate"
+    },
+    {
+      "question": "Oxidation means?",
+      "options": ["loss of electrons","gain of electrons","none","both"],
+      "answer": "loss of electrons"
+    },
+    {
+      "question": "Organic compounds contain?",
+      "options": ["carbon","oxygen","nitrogen","none"],
+      "answer": "carbon"
+    },
+    {
+      "question": "Exothermic releases?",
+      "options": ["heat","cold","mass","none"],
+      "answer": "heat"
+    },
+
+    {
+      "question": "If f(x)=x², f'(3)=?",
+      "options": ["6","3","9","1"],
+      "answer": "6"
+    },
+    {
+      "question": "Determinant of identity matrix?",
+      "options": ["1","0","2","-1"],
+      "answer": "1"
+    },
+    {
+      "question": "Variance always?",
+      "options": ["≥0","≤0","0","1"],
+      "answer": "≥0"
+    },
+    {
+      "question": "Vector magnitude always?",
+      "options": ["positive","negative","zero","random"],
+      "answer": "positive"
+    },
+    {
+      "question": "If two lines parallel slope?",
+      "options": ["equal","opposite","zero","infinite"],
+      "answer": "equal"
+    },
+    {
+      "question": "sin90°?",
+      "options": ["1","0","-1","1/2"],
+      "answer": "1"
+    },
+    {
+      "question": "cos0°?",
+      "options": ["1","0","-1","1/2"],
+      "answer": "1"
+    },
+    {
+      "question": "If a+b=10, average?",
+      "options": ["5","10","2","20"],
+      "answer": "5"
+    },
+    {
+      "question": "Probability always between?",
+      "options": ["0 to 1","0 to 10","-1 to 1","none"],
+      "answer": "0 to 1"
+    },
+    {
+      "question": "If speed doubles, kinetic energy?",
+      "options": ["4x","2x","same","1/2"],
+      "answer": "4x"
+    }
+  ],
+
+  "reap": [
+    {
+      "question": "Coding: FIRE → HKTF, WIND → ?",
+      "options": ["YKPJ","YKPF","XJPF","ZKPF"],
+      "answer": "YKPF"
+    },
+    {
+      "question": "Pattern: 2, 6, 12, 20, ?",
+      "options": ["28","30","32","26"],
+      "answer": "30"
+    },
+    {
+      "question": "Mirror coding: ABC → ZYX, DOG → ?",
+      "options": ["WLT","DLT","WOG","VLT"],
+      "answer": "WLT"
+    },
+    {
+      "question": "If A=1,...Z=26, sum of CAT?",
+      "options": ["24","25","26","27"],
+      "answer": "24"
+    },
+    {
+      "question": "Find missing: 5, 9, 17, 33, ?",
+      "options": ["65","63","60","61"],
+      "answer": "65"
+    },
+    {
+      "question": "Linguistics: moku=red apple, toku=red mango → toku?",
+      "options": ["red mango","green mango","apple","red"],
+      "answer": "red mango"
+    },
+    {
+      "question": "Coding: DOG→GRJ, CAT→?",
+      "options": ["FDW","EDW","FDU","FEW"],
+      "answer": "FDW"
+    },
+    {
+      "question": "Series: 3, 9, 27, ?",
+      "options": ["81","72","54","63"],
+      "answer": "81"
+    },
+    {
+      "question": "If 2A=10, A=?",
+      "options": ["5","4","3","2"],
+      "answer": "5"
+    },
+    {
+      "question": "Graph flat line means?",
+      "options": ["no change","increase","decrease","random"],
+      "answer": "no change"
+    },
+
+    {
+      "question": "Case: cooler works better in?",
+      "options": ["dry air","humid air","cold air","none"],
+      "answer": "dry air"
+    },
+    {
+      "question": "Ice melting in water level?",
+      "options": ["same","increase","decrease","none"],
+      "answer": "same"
+    },
+    {
+      "question": "Fan cooling reason?",
+      "options": ["evaporation","radiation","conduction","none"],
+      "answer": "evaporation"
+    },
+    {
+      "question": "Graph below axis means?",
+      "options": ["negative","positive","zero","none"],
+      "answer": "negative"
+    },
+    {
+      "question": "Slope of straight line?",
+      "options": ["constant","zero","infinite","none"],
+      "answer": "constant"
+    },
+
+    {
+      "question": "Crypt: A+A=B, B=10 invalid because?",
+      "options": ["digit limit","carry","logic","none"],
+      "answer": "digit limit"
+    },
+    {
+      "question": "AB+BA=99 → A+B=?",
+      "options": ["9","10","11","8"],
+      "answer": "9"
+    },
+    {
+      "question": "Series: 1,4,9,16,?",
+      "options": ["25","20","24","21"],
+      "answer": "25"
+    },
+    {
+      "question": "Pattern: A,C,F,J,?",
+      "options": ["O","N","P","M"],
+      "answer": "O"
+    },
+    {
+      "question": "Linguistics: bata=water, bata-na=river → bata-mi?",
+      "options": ["lake","sea","water","none"],
+      "answer": "lake"
+    },
+
+    {
+      "question": "Graph triangle area gives?",
+      "options": ["displacement","velocity","force","none"],
+      "answer": "displacement"
+    },
+    {
+      "question": "If speed constant, acceleration?",
+      "options": ["0","1","2","random"],
+      "answer": "0"
+    },
+    {
+      "question": "Pattern: 7,14,28,?",
+      "options": ["56","54","52","58"],
+      "answer": "56"
+    },
+    {
+      "question": "Coding: ABC→BCD, XYZ→?",
+      "options": ["YZA","YAB","ZAB","YBC"],
+      "answer": "YZA"
+    },
+    {
+      "question": "If sum digits divisible by 3?",
+      "options": ["yes","no","maybe","none"],
+      "answer": "yes"
+    },
+
+    {
+      "question": "Graph parabola peak slope?",
+      "options": ["0","1","2","∞"],
+      "answer": "0"
+    },
+    {
+      "question": "Inverse graph means?",
+      "options": ["xy=constant","x+y=constant","x=y","none"],
+      "answer": "xy=constant"
+    },
+    {
+      "question": "Case: metal feels cold because?",
+      "options": ["conductivity","color","mass","none"],
+      "answer": "conductivity"
+    },
+    {
+      "question": "Series: 10,8,6,?",
+      "options": ["4","5","3","2"],
+      "answer": "4"
+    },
+    {
+      "question": "Coding: HELLO→IFMMP, WORLD→?",
+      "options": ["XPSME","XPSLD","YPSME","XPRME"],
+      "answer": "XPSME"
+    },
+
+    {
+      "question": "Graph irregular displacement?",
+      "options": ["area sum","max value","avg","none"],
+      "answer": "area sum"
+    },
+    {
+      "question": "Ball at top velocity?",
+      "options": ["0","max","min","∞"],
+      "answer": "0"
+    },
+    {
+      "question": "Pattern: 1,1,2,3,5,?",
+      "options": ["8","7","9","6"],
+      "answer": "8"
+    },
+    {
+      "question": "If A+B+C=10, AB+BC+CA?",
+      "options": ["110","100","111","120"],
+      "answer": "110"
+    },
+    {
+      "question": "Graph linear means?",
+      "options": ["direct relation","inverse","random","none"],
+      "answer": "direct relation"
+    },
+
+    {
+      "question": "Case: blowing tea cools because?",
+      "options": ["evaporation","conduction","radiation","none"],
+      "answer": "evaporation"
+    },
+    {
+      "question": "Coding: 123→234, 456→?",
+      "options": ["567","568","569","566"],
+      "answer": "567"
+    },
+    {
+      "question": "Series: 4,6,9,13,?",
+      "options": ["18","17","16","19"],
+      "answer": "18"
+    },
+    {
+      "question": "Graph flat temperature means?",
+      "options": ["phase change","cooling","heating","none"],
+      "answer": "phase change"
+    },
+    {
+      "question": "Non-linear graph means?",
+      "options": ["non-constant slope","constant slope","zero","none"],
+      "answer": "non-constant slope"
+    },
+    {
+      "question": "Final: irregular graph displacement?",
+      "options": ["sum of areas","difference","max","none"],
+      "answer": "sum of areas"
+    }
+  ]
+}

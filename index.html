@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>UGEE Mock Test</title>
+<link rel="icon" type="image/png" href="logo.png">
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- HEADER -->
+<div class="header">
+    <div>
+        <p>IIITH UGEE :</p>
+        <h1>Mock Test</h1>
+    </div>
+
+    <div class="candidate">
+        <p>Candidate Name :</p>
+        <h2 id="candidate-name">Enter Your Name</h2>
+        <p>Subject : UGEE Mock Exam</p>
+    </div>
+</div>
+
+<!-- LOGIN -->
+<div id="login-screen" class="screen">
+    <div class="container">
+
+        <h1>Mock Test</h1>
+
+        <!-- INPUT -->
+        <input type="text" id="username" placeholder="Enter Your Name">
+
+        <!-- BUTTON -->
+        <button id="login-btn" type="button">Start Test</button>
+
+        <br><br>
+
+        <!-- MOCK SELECT -->
+        <select id="test-select">
+            <option value="mock1">Mock Test 1</option>
+            <option value="mock2">Mock Test 2</option>
+            <option value="mock3">Mock Test 3</option>
+            <option value="mock4">Mock Test 4</option>
+        </select>
+
+    </div>
+</div>
+
+<!-- INSTRUCTIONS -->
+<div id="instruction-screen" class="screen hidden">
+
+    <h2>Instructions</h2>
+
+    <ul>
+        <li>Total Questions: <span id="total-questions">0</span></li>
+        <li>Time: 120 Minutes</li>
+        <li>+1 for correct answer</li>
+        <li>-0.25 for wrong answer</li>
+        <li>No negative for unattempted</li>
+    </ul>
+
+    <button id="start-exam-btn" type="button">Start Exam</button>
+
+</div>
+
+<!-- QUIZ -->
+<div id="quiz-screen" class="screen hidden">
+
+    <div class="main-layout">
+
+        <!-- PALETTE -->
+        <div class="palette" id="palette"></div>
+
+        <!-- RIGHT SIDE -->
+        <div class="quiz-content">
+
+            <!-- TOP BAR -->
+            <div class="top-bar">
+                <div id="timer">00:00</div>
+                <div id="question-count">Q1/--</div>
+            </div>
+
+            <!-- QUESTION -->
+            <div class="question-box">
+                <h2 id="question">Loading...</h2>
+            </div>
+
+            <!-- OPTIONS -->
+            <div id="options" class="options-box"></div>
+
+            <!-- ACTION BUTTONS -->
+            <div class="action-buttons">
+                <button id="mark-btn" type="button">Mark for Review</button>
+                <button id="next-btn" type="button">Save & Next</button>
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- RESULT -->
+<div id="result-screen" class="screen hidden">
+
+    <h1>Result</h1>
+
+    <p id="score"></p>
+    <p id="analysis"></p>
+
+</div>
+
+<!-- COPYRIGHT -->
+<div class="copyright">© The Rankers Vision</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
